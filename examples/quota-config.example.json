@@ -1,0 +1,1 @@
+{"services":{"layanan-5-jam":{"label":"Layanan jendela 5 jam","limit":100,"snapshot_stale_after_hours":2,"unit":"persen-jendela","warn_at_percent":80,"window_hours":5},"layanan-7-hari":{"label":"Layanan jendela 7 hari","limit":100,"snapshot_stale_after_hours":24,"unit":"persen-mingguan","warn_at_percent":80,"window_hours":168}}}

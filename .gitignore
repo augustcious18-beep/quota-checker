@@ -1,0 +1,5 @@
+# Data pribadi pengguna tidak ikut ke repo
+quota-config.json
+quota-log.jsonl
+__pycache__/
+*.pyc
